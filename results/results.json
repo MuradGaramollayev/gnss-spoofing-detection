@@ -1,0 +1,180 @@
+{
+  "drives": 400,
+  "thresholds": {
+    "Snapshot (chi-square)": 13.68671011598837,
+    "Window of 10": 22.64047214302292,
+    "CUSUM": 18.06134870856886
+  },
+  "false_alarm_rate": {
+    "Snapshot (chi-square)": 0.0475,
+    "Window of 10": 0.0525,
+    "CUSUM": 0.045
+  },
+  "attacks": {
+    "step": {
+      "Snapshot (chi-square)": {
+        "detected": 1.0,
+        "median_delay_s": 1.0,
+        "median_error_m": 2.3362370090891265
+      },
+      "Window of 10": {
+        "detected": 1.0,
+        "median_delay_s": 2.0,
+        "median_error_m": 4.041356943515398
+      },
+      "CUSUM": {
+        "detected": 1.0,
+        "median_delay_s": 3.0,
+        "median_error_m": 5.160669961833822
+      }
+    },
+    "drift": {
+      "Snapshot (chi-square)": {
+        "detected": 0.85,
+        "median_delay_s": 35.0,
+        "median_error_m": 15.567104283753281
+      },
+      "Window of 10": {
+        "detected": 1.0,
+        "median_delay_s": 14.0,
+        "median_error_m": 4.543072767206866
+      },
+      "CUSUM": {
+        "detected": 1.0,
+        "median_delay_s": 22.0,
+        "median_error_m": 8.482145817811507
+      }
+    },
+    "replay": {
+      "Snapshot (chi-square)": {
+        "detected": 1.0,
+        "median_delay_s": 1.0,
+        "median_error_m": 5.1991042646090975
+      },
+      "Window of 10": {
+        "detected": 1.0,
+        "median_delay_s": 1.0,
+        "median_error_m": 5.81053002627103
+      },
+      "CUSUM": {
+        "detected": 1.0,
+        "median_delay_s": 1.0,
+        "median_error_m": 6.86681523821337
+      }
+    }
+  },
+  "drift_sweep": {
+    "0.2": {
+      "Snapshot (chi-square)": {
+        "detected": 0.1025,
+        "median_delay_s": 52.0,
+        "median_error_m": 11.305015681146514
+      },
+      "Window of 10": {
+        "detected": 0.475,
+        "median_delay_s": 55.0,
+        "median_error_m": 10.324075174879624
+      },
+      "CUSUM": {
+        "detected": 0.34,
+        "median_delay_s": 49.0,
+        "median_error_m": 8.959712127630368
+      }
+    },
+    "0.35": {
+      "Snapshot (chi-square)": {
+        "detected": 0.37,
+        "median_delay_s": 51.5,
+        "median_error_m": 15.520015753621891
+      },
+      "Window of 10": {
+        "detected": 0.9825,
+        "median_delay_s": 27.0,
+        "median_error_m": 7.080517626963119
+      },
+      "CUSUM": {
+        "detected": 0.915,
+        "median_delay_s": 35.0,
+        "median_error_m": 10.587227260669465
+      }
+    },
+    "0.5": {
+      "Snapshot (chi-square)": {
+        "detected": 0.8325,
+        "median_delay_s": 32.0,
+        "median_error_m": 13.124499094983577
+      },
+      "Window of 10": {
+        "detected": 1.0,
+        "median_delay_s": 14.0,
+        "median_error_m": 4.326596625967591
+      },
+      "CUSUM": {
+        "detected": 1.0,
+        "median_delay_s": 21.0,
+        "median_error_m": 7.6262535029286695
+      }
+    },
+    "1.0": {
+      "Snapshot (chi-square)": {
+        "detected": 1.0,
+        "median_delay_s": 9.0,
+        "median_error_m": 4.068235168752803
+      },
+      "Window of 10": {
+        "detected": 1.0,
+        "median_delay_s": 8.0,
+        "median_error_m": 3.630716142092703
+      },
+      "CUSUM": {
+        "detected": 1.0,
+        "median_delay_s": 12.0,
+        "median_error_m": 6.167769112727948
+      }
+    },
+    "2.0": {
+      "Snapshot (chi-square)": {
+        "detected": 1.0,
+        "median_delay_s": 4.0,
+        "median_error_m": 2.681693219201458
+      },
+      "Window of 10": {
+        "detected": 1.0,
+        "median_delay_s": 6.0,
+        "median_error_m": 3.897026200209167
+      },
+      "CUSUM": {
+        "detected": 1.0,
+        "median_delay_s": 7.0,
+        "median_error_m": 5.92622381400313
+      }
+    }
+  },
+  "auc_30s": {
+    "0.2": {
+      "Snapshot (chi-square)": 0.6659625,
+      "Window of 10": 0.76851875,
+      "CUSUM": 0.74244375
+    },
+    "0.35": {
+      "Snapshot (chi-square)": 0.81356875,
+      "Window of 10": 0.945475,
+      "CUSUM": 0.915375
+    },
+    "0.5": {
+      "Snapshot (chi-square)": 0.9379625000000001,
+      "Window of 10": 0.9944250000000001,
+      "CUSUM": 0.9776625000000001
+    },
+    "1.0": {
+      "Snapshot (chi-square)": 0.9993124999999999,
+      "Window of 10": 1.0,
+      "CUSUM": 0.99936875
+    },
+    "2.0": {
+      "Snapshot (chi-square)": 1.0,
+      "Window of 10": 1.0,
+      "CUSUM": 1.0
+    }
+  }
+}
